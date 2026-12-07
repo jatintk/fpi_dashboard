@@ -1,0 +1,28 @@
+sector,scheme,bse_index,bse_match,nse_index,nse_match,nse_name_confirmed_in_search,note
+Automobile and Auto Components,bse24,BSE AUTO,good,NIFTY AUTO,good,yes,
+Capital Goods,bse24,BSE CAPITAL GOODS,good,,none,,No NSE capital-goods index known (Nifty India Manufacturing is broader)
+Chemicals,bse24,,none,NIFTY CHEMICALS,good,no,NSE name unverified; check niftyindices list and start date (recent index)
+Construction,bse24,,none,NIFTY INFRASTRUCTURE,partial,no,Infrastructure is broader than construction
+Construction Materials,bse24,,none,,none,,
+Consumer Durables,bse24,BSE CONSUMER DURABLES,good,NIFTY CONSUMER DURABLES,good,yes,
+Consumer Services,bse24,,none,,none,,Nifty India Consumption / BSE Consumer Discretionary are broader
+Diversified,bse24,,none,,none,,Not an industry
+Fast Moving Consumer Goods,bse24,BSE FMCG,good,NIFTY FMCG,good,yes,
+Financial Services,bse24,BSE FINANCIAL SERVICES,good,NIFTY FINANCIAL SERVICES,good,yes,Banks-only alternatives: BSE BANKEX / NIFTY BANK (partial)
+Forest Materials,bse24,,none,,none,,
+Healthcare,bse24,BSE HEALTHCARE,good,NIFTY HEALTHCARE INDEX,good,yes,NIFTY PHARMA is narrower (partial)
+Information Technology,bse24,BSE INFORMATION TECHNOLOGY,good,NIFTY IT,good,yes,
+"Media, Entertainment & Publication",bse24,,none,NIFTY MEDIA,good,yes,
+Metals & Mining,bse24,BSE METAL,good,NIFTY METAL,good,yes,
+"Oil, Gas & Consumable Fuels",bse24,BSE OIL & GAS,good,NIFTY OIL & GAS,good,no,NSE name unverified; NIFTY ENERGY is broader (includes power)
+Power,bse24,BSE POWER,good,NIFTY ENERGY,partial,yes,NIFTY ENERGY mixes petroleum / gas / power
+Realty,bse24,BSE REALTY,good,NIFTY REALTY,good,yes,
+Services,bse24,,none,NIFTY SERVICES SECTOR,partial,no,NSE name unverified; broad mixed bucket
+Telecommunication,bse24,BSE TELECOM,good,,none,,No NSE telecom index known
+Textiles,bse24,,none,,none,,
+Utilities,bse24,BSE UTILITIES,good,,none,,
+Sovereign,bse24,,none,,none,,Government debt; no equity index
+Others,bse24,,none,,none,,Residual bucket
+Banks,legacy,BSE BANKEX,good,NIFTY BANK,good,yes,Pre-Apr-2022 classification only
+Software & Services,legacy,BSE INFORMATION TECHNOLOGY,partial,NIFTY IT,partial,yes,Pre-Apr-2022 only; roughly IT
+Pharmaceuticals & Biotechnology,legacy,BSE HEALTHCARE,partial,NIFTY PHARMA,good,yes,Pre-Apr-2022 only

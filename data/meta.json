@@ -1,0 +1,505 @@
+{
+ "source": "https://www.fpi.nsdl.co.in/web/StaticReports/Fortnightly_Sector_wise_FII_Investment_Data/",
+ "date_range": [
+  "2019-04-30",
+  "2026-11-30"
+ ],
+ "pages_parsed": 132,
+ "periods": 140,
+ "last_updated": "2026-12-07T13:41:50+00:00",
+ "latest_page": "2026-11-30",
+ "fx_rbi_end_of_period": {
+  "2019-04-30": 69.8368,
+  "2019-05-15": 70.2087,
+  "2020-05-15": 75.5634,
+  "2020-05-31": 75.6369,
+  "2020-08-31": 73.5951,
+  "2020-09-15": 73.4169,
+  "2020-09-30": 73.7978,
+  "2020-10-15": 73.2677,
+  "2020-10-31": 73.9732,
+  "2020-11-15": 74.6713,
+  "2020-11-30": 73.7983,
+  "2020-12-15": 73.6532,
+  "2020-12-31": 73.0536,
+  "2021-01-15": 73.0243,
+  "2021-01-31": 72.9519,
+  "2021-02-15": 72.5906,
+  "2021-02-28": 73.0408,
+  "2021-03-15": 72.7097,
+  "2021-03-31": 73.5047,
+  "2021-04-15": 75.1699,
+  "2021-04-30": 74.0232,
+  "2021-05-15": 73.3721,
+  "2021-05-31": 72.5211,
+  "2021-08-31": 73.1536,
+  "2021-09-15": 73.6712,
+  "2021-09-30": 74.2551,
+  "2021-10-15": 75.3039,
+  "2021-10-31": 74.7858,
+  "2021-11-15": 74.3548,
+  "2021-11-30": 75.0885,
+  "2021-12-15": 76.0433,
+  "2021-12-31": 74.3025,
+  "2022-01-15": 74.1157,
+  "2022-01-31": 74.9674,
+  "2022-02-15": 75.6611,
+  "2022-02-28": 75.4882,
+  "2022-03-15": 76.4879,
+  "2022-03-31": 75.8071,
+  "2022-04-15": 76.2248,
+  "2022-04-30": 76.4242,
+  "2022-05-15": 77.3543,
+  "2022-05-31": 77.6641,
+  "2022-07-31": 79.4203,
+  "2022-08-15": 79.7011,
+  "2022-08-31": 79.7194,
+  "2022-09-15": 79.583,
+  "2022-09-30": 81.5522,
+  "2022-10-15": 82.3877,
+  "2022-10-31": 82.3934,
+  "2022-11-15": 81.428,
+  "2022-11-30": 81.597,
+  "2022-12-15": 82.4822,
+  "2022-12-31": 82.7862,
+  "2023-01-15": 81.4328,
+  "2023-01-31": 81.7387,
+  "2023-02-15": 82.8621,
+  "2023-02-28": 82.6816,
+  "2023-03-15": 82.4955,
+  "2023-03-31": 82.2169,
+  "2023-04-15": 81.9755,
+  "2023-04-30": 81.7829,
+  "2023-05-15": 82.2841,
+  "2023-05-31": 82.6773,
+  "2023-06-15": 82.1982,
+  "2023-06-30": 82.0428,
+  "2023-07-15": 82.1021,
+  "2023-07-31": 82.2481,
+  "2023-08-15": 82.9521,
+  "2023-08-31": 82.6784,
+  "2023-09-15": 83.0557,
+  "2023-09-30": 83.058,
+  "2023-10-15": 83.2574,
+  "2023-10-31": 83.2692,
+  "2023-11-15": 83.1272,
+  "2023-11-30": 83.35,
+  "2023-12-15": 83.1802,
+  "2023-12-31": 83.1164,
+  "2024-01-15": 82.853,
+  "2024-01-31": 83.0805,
+  "2024-02-15": 83.0119,
+  "2024-02-29": 82.9246,
+  "2024-03-15": 82.8919,
+  "2024-03-31": 83.3739,
+  "2024-04-15": 83.4422,
+  "2024-04-30": 83.5187,
+  "2024-05-15": 83.5092,
+  "2024-05-31": 83.2988,
+  "2024-07-31": 83.744,
+  "2024-08-15": 83.9366,
+  "2024-08-31": 83.8709,
+  "2024-09-15": 83.918,
+  "2024-09-30": 83.7888,
+  "2024-10-15": 84.0736,
+  "2024-10-31": 84.0886,
+  "2024-11-15": 84.405,
+  "2024-11-30": 84.4971,
+  "2024-12-15": 84.8411,
+  "2024-12-31": 85.6232,
+  "2025-01-15": 86.5008,
+  "2025-01-31": 86.6414,
+  "2025-02-15": 86.8862,
+  "2025-02-28": 87.4006,
+  "2025-03-15": 87.0833,
+  "2025-03-31": 85.5814,
+  "2025-04-15": 85.6905,
+  "2025-04-30": 85.0535,
+  "2025-05-15": 85.5871,
+  "2025-05-31": 85.4778,
+  "2025-07-31": 87.5544,
+  "2025-08-15": 87.4852,
+  "2025-08-31": 87.8514,
+  "2025-09-15": 88.269,
+  "2025-09-30": 88.7923,
+  "2025-10-15": 88.2898,
+  "2025-10-31": 88.7241,
+  "2025-11-15": 88.742,
+  "2025-11-30": 89.4557,
+  "2025-12-15": 90.7228,
+  "2025-12-31": 89.9198,
+  "2026-01-15": 90.2016,
+  "2026-01-31": 91.8983,
+  "2026-02-15": 90.7415,
+  "2026-02-28": 90.9542,
+  "2026-03-15": 92.4405,
+  "2026-03-31": 94.6543,
+  "2026-04-15": 93.3885,
+  "2026-04-30": 95.2417,
+  "2026-05-15": 95.9255,
+  "2026-05-31": 95.3845,
+  "2026-06-30": 94.5975,
+  "2026-07-15": 96.2219,
+  "2026-07-31": 95.3706,
+  "2026-08-15": 95.4263,
+  "2026-08-31": 95.4509,
+  "2026-09-15": 95.9253,
+  "2026-09-30": 95.9832,
+  "2026-10-15": 95.0691,
+  "2026-10-31": 95.2492,
+  "2026-11-15": 94.1997,
+  "2026-11-30": 92.5699
+ },
+ "sector_scheme_changes": [
+  {
+   "from": "2019-05-15",
+   "scheme": "legacy"
+  },
+  {
+   "from": "2022-04-30",
+   "scheme": "bse24"
+  }
+ ],
+ "missing_fortnights": [
+  {
+   "period_end": "2019-04-30",
+   "net_investment": true,
+   "auc": true,
+   "page_published": false
+  },
+  {
+   "period_end": "2019-05-31",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2019-06-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2019-06-30",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2019-07-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2019-07-31",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2019-08-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2019-08-31",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2019-09-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2019-09-30",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2019-10-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2019-10-31",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2019-11-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2019-11-30",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2019-12-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2019-12-31",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2020-01-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2020-01-31",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2020-02-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2020-02-29",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2020-03-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2020-03-31",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2020-04-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2020-04-30",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2020-05-15",
+   "net_investment": true,
+   "auc": true,
+   "page_published": false
+  },
+  {
+   "period_end": "2020-06-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2020-06-30",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2020-07-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2020-07-31",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2020-08-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2020-08-31",
+   "net_investment": true,
+   "auc": true,
+   "page_published": false
+  },
+  {
+   "period_end": "2021-06-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2021-06-30",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2021-07-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2021-07-31",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2021-08-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2021-08-31",
+   "net_investment": true,
+   "auc": true,
+   "page_published": false
+  },
+  {
+   "period_end": "2022-06-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2022-06-30",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2022-07-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2022-07-31",
+   "net_investment": true,
+   "auc": true,
+   "page_published": false
+  },
+  {
+   "period_end": "2024-06-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2024-06-30",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2024-07-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2024-07-31",
+   "net_investment": true,
+   "auc": true,
+   "page_published": false
+  },
+  {
+   "period_end": "2025-06-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2025-06-30",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2025-07-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2025-07-31",
+   "net_investment": true,
+   "auc": true,
+   "page_published": false
+  },
+  {
+   "period_end": "2026-06-15",
+   "net_investment": false,
+   "auc": false,
+   "page_published": false
+  },
+  {
+   "period_end": "2026-06-30",
+   "net_investment": true,
+   "auc": true,
+   "page_published": false
+  }
+ ],
+ "groups": {
+  "equity": [
+   "equity"
+  ],
+  "debt": [
+   "debt_general",
+   "debt_vrr",
+   "debt_far"
+  ],
+  "hybrid": [
+   "hybrid"
+  ],
+  "mf": [
+   "mf_equity",
+   "mf_debt",
+   "mf_hybrid",
+   "mf_solution",
+   "mf_other"
+  ],
+  "aif": [
+   "aif"
+  ],
+  "total": [
+   "total"
+  ]
+ },
+ "notes": [
+  "Note: - The net investment and AUC of FPIs in Debt VRR segment have been included in the aforesaid report w.e.f. April 30, 2020. - The aforementioned report for December 31, 2021 have been revised on July 13, 2021 based on revised reporting received from Custodian(s).",
+  "Note: BSE and NSE vide its Press release dated March 21, 2022 have announced that it has adopted Common Industry Classification structure for Companies Listed and Traded at NSE and BSE. Accordingly, NSDL has considered the aforesaid new Common Industry Classification structure as provided by BSE in respect of aforesaid report w.e.f. April 30, 2022. For more details on Sector classification, please refer to BSE industry classification details as published on its website: https://www.bseindia.com/static/about/Industry_Classification.aspx BSE has classified around 4800 number of issuers into 22 sectors. NSDL has decided to rely on the BSE classification. Any FPI investment outside those 4800 issuers, is classified under 'Others'.",
+  "Note: BSE and NSE vide its Press release dated March 21, 2022 have informed and adopted Common Industry Classification structure for Companies Listed and Traded at NSE and BSE. Accordingly, NSDL has considered the aforesaid new Common Industry Classification structure as provided by BSE in respect of aforesaid report w.e.f. April 30, 202. For Sector classification, please refer to BSE industry classification as published on its website : https://www.bseindia.com/static/about/Industry_Classification.aspx BSE has classified around 4800 number of issuers into 22 sectors. NSDL has decided to rely on the BSE classification. Any FPI investment outside those 4800 issuers, is classified under 'Others'.",
+  "Note: BSE and NSE vide its Press release dated March 21, 2022 have informed and adopted Common Industry Classification structure for Companies Listed and Traded at NSE and BSE. Accordingly, NSDL has considered the aforesaid new Common Industry Classification structure as provided by BSE in respect of aforesaid report w.e.f. April 30, 2022. Any FPI investment outside those 4700 issuers, is classified under 'Others'. For Sector classification, please refer to BSE industry classification as published on its website : https://www.bseindia.com/static/about/Industry_Classification.aspx BSE has classified around 4800 number of issuers into 22 sectors. NSDL has decided to rely on the BSE classification. Any FPI investment outside those 4800 issuers, is classified under 'Others'.",
+  "Note: BSE and NSE vide its Press release dated March 21, 2022 have informed and adopted Common Industry Classification structure for Companies Listed and Traded at NSE and BSE. Accordingly, NSDL has considered the aforesaid new Common Industry Classification structure as provided by BSE in respect of aforesaid report w.e.f. April 30, 2022. For Sector classification, please refer to BSE industry classification as published on its website : https://www.bseindia.com/static/about/Industry_Classification.aspx BSE has classified around 4800 number of issuers into 22 sectors. NSDL has decided to rely on the BSE classification. Any FPI investment outside those 4800 issuers, is classified under 'Others'.",
+  "Note: BSE and NSE vide its Press release dated March 21, 2022 have informed and adopted Common Industry Classification structure for Companies Listed and Traded at NSE and BSE. Accordingly, NSDL has considered the aforesaid new Common Industry Classification structure as provided by BSE in respect of aforesaid report w.e.f. April 30, 2022. For more details on Sector classification, please refer to BSE industry classification details as published on its website: https://www.bseindia.com/static/about/Industry_Classification.aspx BSE has classified around 4800 number of issuers into 22 sectors. NSDL has decided to rely on the BSE classification. Any FPI investment outside those 4800 issuers, is classified under 'Others'."
+ ]
+}
